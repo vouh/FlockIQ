@@ -8,6 +8,13 @@ import { media, poultryGallery, systemGallery, trackingGallery } from "@/lib/med
 
 export const metadata: Metadata = { title: "About us" };
 
+const team = [
+  { name: "Stephen", role: "Founder" },
+  { name: "Kelvin Kibiru" },
+  { name: "Wiltord" },
+  { name: "Kelvin Ndung'u" },
+];
+
 const roadmap = [
   { stage: "1. Monitoring", text: "Behaviour tracking, bird classification, droppings photos, alerts to the farmer's phone.", status: "Building now" },
   { stage: "2. Advice", text: "Possible conditions and what the farmer should do next.", status: "Next" },
@@ -61,8 +68,23 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <section className="bg-white section-pad">
+        <div className="container-page">
+          <p className="eyebrow">Our team</p>
+          <h2 className="mt-3 text-2xl font-bold text-deep-forest sm:text-3xl">The people building FlockIQ</h2>
+          <ul className="mt-6 grid gap-4 sm:mt-8 sm:grid-cols-2 lg:grid-cols-4">
+            {team.map((m) => (
+              <li key={m.name} className="rounded-2xl bg-off-white p-5 sm:p-6">
+                <h3 className="font-semibold text-deep-forest">{m.name}</h3>
+                {m.role ? <p className="mt-1 text-sm text-muted">{m.role}</p> : null}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       <SplitMedia
-        tone="white"
+        tone="mint"
         reverse
         eyebrow="What we build"
         title="An eye on the house — for every common poultry type."
@@ -150,7 +172,7 @@ export default function AboutPage() {
               ["Honest advice", "Possible conditions, never a false diagnosis. A vet confirms."],
               ["Farmer first", "Mobile first, no technical knowledge needed."],
               ["Local network", "Vets and agrovets close to the farm."],
-              ["Always learning", "Every confirmed case makes FlockIQ smarter."],
+              ["Always learning", "FlockIQ will improve as vets confirm cases."],
             ].map(([t, d]) => (
               <div key={t}>
                 <h3 className="font-semibold text-deep-forest">{t}</h3>

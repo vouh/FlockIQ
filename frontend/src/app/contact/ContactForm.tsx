@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { submitContactAction } from "@/lib/leads";
 
@@ -101,6 +102,13 @@ export default function ContactForm() {
       <button type="submit" disabled={status === "sending"} className="btn-primary w-full disabled:opacity-60 sm:w-auto">
         {status === "sending" ? "Sending…" : "Send message"}
       </button>
+      <p className="text-xs text-muted">
+        We use your details only to reply to you. See our{" "}
+        <Link href="/privacy" className="font-semibold text-brand underline">
+          privacy notice
+        </Link>
+        .
+      </p>
     </form>
   );
 }

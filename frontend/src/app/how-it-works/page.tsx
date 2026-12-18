@@ -56,7 +56,7 @@ const steps = [
   {
     n: "06",
     title: "The system learns",
-    text: "Cases confirmed by farmers and vets feed back into FlockIQ, so suggestions get better over time.",
+    text: "Cases confirmed by farmers and vets feed back into FlockIQ, so suggestions will improve as vets confirm cases.",
   },
 ];
 

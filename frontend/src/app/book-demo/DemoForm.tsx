@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { submitDemoAction } from "@/lib/leads";
 
@@ -119,6 +120,13 @@ export default function DemoForm() {
       <button type="submit" disabled={status === "sending"} className="btn-primary disabled:opacity-60">
         {status === "sending" ? "Sending…" : "Book a demo"}
       </button>
+      <p className="text-xs text-muted">
+        We use your details only to reply to you. See our{" "}
+        <Link href="/privacy" className="font-semibold text-brand underline">
+          privacy notice
+        </Link>
+        .
+      </p>
     </form>
   );
 }

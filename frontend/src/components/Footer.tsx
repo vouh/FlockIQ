@@ -40,6 +40,11 @@ export default function Footer() {
                 Book a demo
               </Link>
             </li>
+            <li>
+              <Link href="/privacy" className="inline-block py-1 hover:text-white">
+                Privacy
+              </Link>
+            </li>
           </ul>
         </div>
         <div>
